@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two-Column Sand-Door Puzzle — AI Search &amp; Genetic Algorithm Lab</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>Two-Column Sand-Door Puzzle (Sandbox AI Lab)</h1>
+        <div class="subtitle">
+          University AI Course · Uninformed · Informed · Local Search · 7-Step Darwinian Genetic Algorithm
+        </div>
+      </div>
+      <nav class="nav-controls" aria-label="Primary sections">
+        <button type="button" class="nav-tab active" data-tab="studio">Solver Studio</button>
+        <button type="button" class="nav-tab" data-tab="benchmarks">Benchmarks &amp; Ablations</button>
+        <button type="button" class="nav-tab" data-tab="theory">Theory &amp; 7-Step Design</button>
+        <button type="button" class="btn" id="themeToggleBtn">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: SOLVER STUDIO -->
+    <section class="tab-panel" data-panel="studio">
+      <div class="studio-grid">
+        <!-- Left Column: Dark-Navy Interactive Stage, Manual Play, Playback & Trajectory Chart -->
+        <div class="card">
+          <div class="puzzle-stage-shell">
+            <div class="stage-top-bar">
+              <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+                <button type="button" class="stage-btn view-mode-btn active" data-view="both">Side-by-Side</button>
+                <button type="button" class="stage-btn view-mode-btn" data-view="2d">2D Apparatus</button>
+                <button type="button" class="stage-btn view-mode-btn" data-view="3d">3D Glass Tower</button>
+                <label style="display:flex;align-items:center;gap:5px;font-size:0.77rem;color:#cbd5e1;cursor:pointer;margin-left:4px;">
+                  <input type="checkbox" id="overlayToggle" />
+                  Cost &amp; unit overlays
+                </label>
+              </div>
+              <span class="muted" style="font-size:0.75rem;color:#94a3b8;">Click 2D/3D trapdoors (↓) or side gates (↔)</span>
+            </div>
+
+            <div class="boards-stage" id="boardsStage" data-view="both">
+              <div class="board-pane board-2d-pane">
+                <div class="pane-header">
+                  <span>2D Interactive Apparatus</span>
+                  <span>Goal: Drain all sand to Bucket</span>
+                </div>
+                <div id="board2dContainer" style="width:100%;display:flex;justify-content:center;"></div>
+              </div>
+
+              <div class="board-pane board-3d-pane">
+                <div class="pane-header">
+                  <span>3D Rotatable Glass Tower</span>
+                  <div class="cam-controls" style="display:flex;gap:4px;">
+                    <button type="button" class="stage-btn" id="camIsoBtn">Iso</button>
+                    <button type="button" class="stage-btn" id="camFrontBtn">Front</button>
+                    <button type="button" class="stage-btn" id="camLowBtn">Low</button>
+                    <button type="button" class="stage-btn" id="camZoomInBtn">+</button>
+                    <button type="button" class="stage-btn" id="camZoomOutBtn">−</button>
+                  </div>
+                </div>
+                <div id="board3dContainer" style="width:100%"></div>
+              </div>
+            </div>
+
+            <!-- Manual Play HUD -->
+            <div class="stage-footer-bar">
+              <div class="manual-hud">
+                <div class="hud-stat">Moves:<strong class="mono" id="manualMovesCount">0</strong></div>
+                <div class="hud-stat">Paid Cost g(n):<strong class="mono" id="manualCostCount">0</strong></div>
+                <div class="hud-stat">Bucket:<strong class="mono" id="manualBucketCount">0</strong></div>
+                <div class="hud-stat">Conflict:<strong class="mono" id="manualConflictCount">0</strong></div>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button type="button" class="stage-btn" id="manualUndoBtn" disabled>↩ Undo</button>
+                <button type="button" class="stage-btn" id="manualRedoBtn" disabled>↪ Redo</button>
+                <button type="button" class="stage-btn" id="manualResetBtn">↺ Reset Board</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="goal-banner" id="goalBanner" hidden></div>
+          <div class="progress-pill" id="liveProgressBanner" hidden></div>
+
+          <!-- Solver Playback Bar -->
+          <div class="playback-bar" id="solverPlaybackBar">
+            <button type="button" class="btn btn-sm" id="pbFirstBtn" title="First step">⏮</button>
+            <button type="button" class="btn btn-sm" id="pbPrevBtn" title="Previous step">◀</button>
+            <button type="button" class="btn btn-primary btn-sm" id="pbPlayPauseBtn">▶ Play</button>
+            <button type="button" class="btn btn-sm" id="pbNextBtn" title="Next step">▶</button>
+            <button type="button" class="btn btn-sm" id="pbLastBtn" title="Last step">⏭</button>
+            <button type="button" class="btn btn-sm" id="pbStopBtn" title="Stop &amp; Reset">⏹</button>
+            <label style="display:flex;align-items:center;gap:6px;font-size:0.78rem;margin-left:auto;">
+              Speed:
+              <input type="range" id="pbSpeedRange" min="60" max="800" step="20" value="280" />
+              <span id="pbSpeedLabel" class="muted mono">280 ms</span>
+            </label>
+          </div>
+          <div class="muted" id="stepSummaryLabel" style="margin-top:6px;">
+            Manual play ready — click any glowing green trapdoor (↓) or amber side gate (↔).
+          </div>
+          <div class="timeline-wrap" id="timelineChips"></div>
+
+          <!-- Conflict Gauge & Live Telemetry -->
+          <div class="conflict-gauge-wrap">
+            <div class="gauge-header">
+              <span>Remaining Conflict Progress</span>
+              <span class="mono" id="conflictGaugeLabel">conflict_number = 0</span>
+            </div>
+            <div class="gauge-track">
+              <div class="gauge-fill" id="conflictGaugeFill" style="width:0%"></div>
+            </div>
+          </div>
+
+          <div class="telemetry-grid">
+            <div class="tel-card">
+              <div class="tel-label">Mode / Step</div>
+              <div class="tel-val mono" id="telStep">Manual (0)</div>
+            </div>
+            <div class="tel-card">
+              <div class="tel-label">Path Cost g(n)</div>
+              <div class="tel-val mono" id="telPathCost">0</div>
+            </div>
+            <div class="tel-card">
+              <div class="tel-label">Heuristics (Cut / Net)</div>
+              <div class="tel-val mono" id="telHeuristics">0 / 0</div>
+            </div>
+            <div class="tel-card">
+              <div class="tel-label">Conflict Number</div>
+              <div class="tel-val mono" id="telConflict">0</div>
+            </div>
+            <div class="tel-card">
+              <div class="tel-label">Nodes Exp / Gen</div>
+              <div class="tel-val mono" id="telNodes">—</div>
+            </div>
+            <div class="tel-card">
+              <div class="tel-label">Runtime &amp; Status</div>
+              <div class="tel-val" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                <span class="mono" id="telElapsed">—</span>
+                <span class="status-badge" id="telStatusBadge">Manual</span>
+              </div>
+            </div>
+          </div>
+          <div class="muted" id="solverExtraNotice" style="margin-top:8px;"></div>
+
+          <!-- Inline Conflict & Cost Along Path SVG Chart -->
+          <div style="margin-top:14px;" id="inlineProgressChart"></div>
+        </div>
+
+        <!-- Right Column: Board Setup, Solver Controls, GA Drawer -->
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <div class="card">
+            <h2 class="card-title">
+              <span>Apparatus Setup &amp; State Generator</span>
+              <button type="button" class="btn btn-sm" id="toggleEditorBtn">Custom Board Editor</button>
+            </h2>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="presetSelect">Preset Apparatus</label>
+                <select id="presetSelect">
+                  <option value="easy">Easy (Light Fill)</option>
+                  <option value="medium" selected>Medium (Moderate Fill)</option>
+                  <option value="hard">Hard (Heavy Fill)</option>
+                  <option value="classic_funnel">Classic Funnel (Side Gates)</option>
+                </select>
+              </div>
+              <div class="form-field" style="justify-content:flex-end;">
+                <button type="button" class="btn" id="applyPresetBtn">Load Preset</button>
+              </div>
+
+              <div class="form-field">
+                <label for="rowsInput">Rows (Default 5)</label>
+                <input type="number" id="rowsInput" min="2" max="7" value="5" />
+              </div>
+              <div class="form-field">
+                <label for="seedInput">RNG Seed</label>
+                <input type="number" id="seedInput" value="42" />
+              </div>
+              <div class="form-field full">
+                <button type="button" class="btn" id="randomBoardBtn">🎲 Generate Valid Random Board</button>
+              </div>
+            </div>
+
+            <div class="editor-panel" id="customEditorPanel" hidden>
+              <div class="muted">Click any cell to cycle sand level (0 → 1 → 2 half-units):</div>
+              <div class="editor-grid" id="editorGrid"></div>
+              <div class="form-field">
+                <label for="editorTextInput">Or Comma-Separated Half-Units (0,1,2)</label>
+                <input type="text" id="editorTextInput" />
+              </div>
+              <button type="button" class="btn btn-primary" style="margin-top:8px;" id="editorApplyBtn">Apply Custom Board</button>
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Solver Controls (4 AI Paradigms)</h2>
+
+            <div class="toolbar-row">
+              <button type="button" class="btn btn-hero" id="solveAllCostBtn" style="flex:1;">
+                ⚡ Solve At All Cost
+              </button>
+              <button type="button" class="btn btn-danger" id="terminateBtn" disabled>
+                ⏹ Terminate
+              </button>
+            </div>
+
+            <div class="toolbar-row">
+              <button type="button" class="btn btn-primary" id="solveBtn" style="flex:1;">
+                ▶ Run Selected Algorithm
+              </button>
+              <button type="button" class="btn" id="compareAllBtn">
+                📊 Compare All Algorithms
+              </button>
+            </div>
+
+            <div class="family-tabs" id="familyTabs">
+              <button type="button" class="family-tab active" data-family="all">All (15)</button>
+              <button type="button" class="family-tab" data-family="uninformed">Uninformed</button>
+              <button type="button" class="family-tab" data-family="informed">Informed</button>
+              <button type="button" class="family-tab" data-family="local">Local</button>
+              <button type="button" class="family-tab" data-family="evolutionary">Genetic (GA)</button>
+            </div>
+
+            <div class="algo-pills" id="algoPills"></div>
+
+            <!-- Contextual Parameters -->
+            <div class="form-grid" id="activeParamsGrid">
+              <div class="form-field full" id="heuristicGroup">
+                <label for="heuristicSelect">Admissible Heuristic</label>
+                <select id="heuristicSelect">
+                  <option value="network_bound" selected>Network Bound (Tighter DP Relaxation)</option>
+                  <option value="cut_bound">Cut Bound (Row-Slice Lower Bound)</option>
+                </select>
+              </div>
+              <div class="form-field" id="weightGroup" hidden>
+                <label for="weightInput">Weighted A* (w)</label>
+                <input type="number" id="weightInput" min="1" max="5" step="0.1" value="1.5" />
+              </div>
+              <div class="form-field" id="depthLimitGroup" hidden>
+                <label for="depthLimitInput">Depth Limit (DLS/IDDFS)</label>
+                <input type="number" id="depthLimitInput" min="2" max="50" value="18" />
+              </div>
+              <div class="form-field" id="beamWidthGroup" hidden>
+                <label for="beamWidthInput">Beam Width (k)</label>
+                <input type="number" id="beamWidthInput" min="2" max="64" value="16" />
+              </div>
+            </div>
+
+            <!-- Collapsible GA Parameters Drawer -->
+            <details class="drawer" id="gaParamsDrawer">
+              <summary>Darwinian Genetic Algorithm Parameters (Steps 2–7)</summary>
+              <div class="form-grid" style="margin-top:10px;">
+                <div class="form-field">
+                  <label for="gaPopInput">Population Size (N)</label>
+                  <input type="number" id="gaPopInput" min="10" max="300" value="80" />
+                </div>
+                <div class="form-field">
+                  <label for="gaLenInput">Sequence Length (L)</label>
+                  <input type="number" id="gaLenInput" min="6" max="60" value="28" />
+                </div>
+                <div class="form-field">
+                  <label for="gaGensInput">Generations</label>
+                  <input type="number" id="gaGensInput" min="10" max="500" value="120" />
+                </div>
+                <div class="form-field">
+                  <label for="gaMutRateInput">Mutation Rate</label>
+                  <input type="number" id="gaMutRateInput" min="0" max="1" step="0.05" value="0.25" />
+                </div>
+                <div class="form-field">
+                  <label for="gaSelectionSelect">Selection (Step 7)</label>
+                  <select id="gaSelectionSelect">
+                    <option value="tournament" selected>k-Tournament (k=4)</option>
+                    <option value="roulette">Roulette Wheel</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="gaCrossoverSelect">Crossover (Step 6)</label>
+                  <select id="gaCrossoverSelect">
+                    <option value="two_point" selected>Two-Point</option>
+                    <option value="single_point">Single-Point</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="gaMutationSelect">Mutation Op (Step 6)</label>
+                  <select id="gaMutationSelect">
+                    <option value="point" selected>Point Replacement</option>
+                    <option value="swap">Swap Two Positions</option>
+                    <option value="reverse">Reverse Sub-Sequence</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="gaLethalSelect">Lethal Handling</label>
+                  <select id="gaLethalSelect">
+                    <option value="resample" selected>Resample Valid</option>
+                    <option value="zero_fitness">Zero Fitness</option>
+                    <option value="repair">Repair Illegal</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="gaLargeConstInput">Large_constant</label>
+                  <input type="number" id="gaLargeConstInput" min="500" max="100000" step="500" value="10000" />
+                </div>
+                <div class="form-field">
+                  <label for="gaScaleSelect">Fitness Scaling f/g</label>
+                  <select id="gaScaleSelect">
+                    <option value="linear" selected>Linear</option>
+                    <option value="sqrt">Square Root (sqrt)</option>
+                    <option value="log">Logarithmic (log1p)</option>
+                  </select>
+                </div>
+              </div>
+            </details>
+          </div>
+
+          <!-- GA Convergence Card (shown after GA run) -->
+          <div class="card" id="gaConvergenceCard" hidden>
+            <h2 class="card-title">GA Generational Convergence</h2>
+            <div id="gaFitnessChart"></div>
+            <div id="gaConflictChart" style="margin-top:12px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: BENCHMARKS & ABLATIONS -->
+    <section class="tab-panel" data-panel="benchmarks" hidden>
+      <div class="card">
+        <div class="card-title">
+          <span>Live Multi-Algorithm Benchmark (Current Board)</span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="benchRunBtn">📊 Run All 4 Families</button>
+            <button type="button" class="btn btn-danger btn-sm" id="benchTerminateBtn" disabled>⏹ Terminate</button>
+            <button type="button" class="btn btn-sm" id="exportJsonBtn">Export JSON</button>
+            <button type="button" class="btn btn-sm" id="exportCsvBtn">Export CSV</button>
+          </div>
+        </div>
+        <div class="muted" id="benchStatusLabel" style="margin-bottom:10px;">
+          Click "Run All 4 Families" or "Compare All Algorithms" in Studio to stream live results row-by-row.
+        </div>
+        <div class="table-scroll">
+          <table class="data-table" id="benchmarkTable">
+            <thead>
+              <tr>
+                <th>Algorithm</th>
+                <th>Family</th>
+                <th>Status</th>
+                <th>Moves</th>
+                <th>Sandbox Cost</th>
+                <th>Nodes / Evals</th>
+                <th>Time (ms)</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="charts-grid">
+        <div id="benchCostChart"></div>
+        <div id="benchNodesChart"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: THEORY & 7-STEP DESIGN -->
+    <section class="tab-panel" data-panel="theory" hidden>
+      <div class="theory-section">
+        <div class="card">
+          <h2 class="card-title">1. Two-Column Sand-Door Puzzle Formulation (Step 1)</h2>
+          <p>
+            The apparatus consists of <strong>R = 5</strong> stacked rows of two glass sand boxes (10 boxes total, stored top-to-bottom left-then-right) above a shared collection <strong>bucket</strong>. Each box holds an integer half-box sand amount in <code>{0, 1, 2}</code>, paired with an open/closed vertical trapdoor bitmask <code>opened</code>.
+          </p>
+          <div class="formula-box">
+            Actions: down(index) [0 ≤ index &lt; 2R] | side(row) [0 ≤ row &lt; R, legal iff pair is (2,0) or (0,2)]<br />
+            Step Cost: cost(side(row)) = 1  |  cost(down(i)) = 1 + 2 × (source_before + source_after)<br />
+            Goal Test: sum(state.boxes) == 0  (all sand drained into bucket)
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">2. Seven-Step Darwinian Genetic Algorithm Formulation (Steps 2–7)</h2>
+          <ul>
+            <li><strong>Step 2 (Encoding):</strong> Fixed-length action sequence <code>A = (a₁, …, a_L)</code> executed sequentially from <code>s₀</code>, halting immediately once <code>goal_test(s_t)</code> becomes <code>True</code>.</li>
+            <li><strong>Step 3 (<code>path_goal_test</code>):</strong> Simulates <code>A</code> from <code>s₀</code> and returns <code>True</code> iff any reached state satisfies <code>goal_test(s_t)</code>.</li>
+            <li><strong>Step 4 (<code>conflict_number</code>):</strong> <code>conflict_number(s) = sum(s.boxes) + count(b &gt; 0)</code>, guaranteed <code>0 ⇔ goal_test(s)</code>. During simulation, we record <code>min_conflict_along_path</code> across all visited states.</li>
+            <li><strong>Step 5 (Piecewise Fitness):</strong>
+              <div class="formula-box" style="margin-top:6px;">
+                If path_goal_test == True:  fitness(A) = Large_constant − path_cost(A)<br />
+                Else (non-lethal):          fitness(A) = max(1, Base_constant − w₁·f(min_conflict) − w₂·g(path_cost) − w_inv·invalid)
+              </div>
+            </li>
+            <li><strong>Step 6 (Operators &amp; Lethal Mutations):</strong> Supports <code>point</code>, <code>swap</code>, and <code>reverse</code> mutations, <code>single_point</code> &amp; <code>two_point</code> crossover, plus <code>resample</code>, <code>zero_fitness</code>, and <code>repair</code> lethal-mutation handling.</li>
+            <li><strong>Step 7 (<code>select</code> Mating Pool):</strong> Evaluates fitness internally and returns a mating pool of exact length <code>N</code> (allowing duplicates) via 4-Tournament or Roulette Wheel, paired consecutively <code>(pool[0], pool[1]), (pool[2], pool[3]), …</code>.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">3. Admissible Heuristics for A* &amp; RBFS</h2>
+          <p>
+            Every <code>down(i)</code> opening requires <code>boxes[i] ≥ 1</code>, so every vertical door action costs at least <code>1 + 2 × (1 + 0) = 3</code>, while every <code>side(r)</code> costs <code>1</code>. Both <code>cut_bound</code> and <code>network_bound</code> compute valid lower bounds on remaining openings × 3, guaranteeing 100% cost-optimal solutions under <code>A*</code> and <code>RBFS</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/ui/app.js"></script>
+</body>
+</html>

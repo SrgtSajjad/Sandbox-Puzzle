@@ -1,0 +1,131 @@
+seed,boxes,total_sand,algorithm,category,solved,status,path_cost,moves,nodes_expanded,nodes_generated,elapsed_ms
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,BFS,uninformed,True,solved,62,10,20270,27398,1334.063
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,UCS,uninformed,False,limit,0,0,31224,46997,2000.13
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,DFS,uninformed,True,solved,96,28,28,112,0.753
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,IDDFS,uninformed,False,limit,0,0,28362,203056,2000.232
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,Greedy Best-First,informed,True,solved,64,12,12,70,1.615
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,A* (cut_bound),informed,True,solved,54,14,18441,24692,700.584
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,A* (network_bound),informed,True,solved,54,14,17211,24072,1037.564
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,RBFS,informed,False,limit,0,0,18415,134794,3000.08
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,Weighted A* (w=1.5),informed,True,solved,54,14,15765,29437,872.654
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,HC (steepest),local,False,local_optimum,27,5,6,43,0.907
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,Simulated Annealing,local,True,solved,87,17,17,17,0.346
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,Local Beam,local,True,solved,66,10,123,539,13.063
+11,"[1, 1, 2, 1, 1, 1, 0, 1, 2, 2]",12,Genetic Algorithm,evolutionary,True,solved,62,12,2240,0,659.161
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,BFS,uninformed,True,solved,53,9,5792,7816,265.295
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,UCS,uninformed,True,solved,46,10,9554,11163,471.066
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,DFS,uninformed,True,solved,60,12,12,47,0.381
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,IDDFS,uninformed,False,limit,0,0,36810,213830,2000.17
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,Greedy Best-First,informed,True,solved,53,9,9,48,0.945
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,A* (cut_bound),informed,True,solved,46,10,5512,6673,173.396
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,A* (network_bound),informed,True,solved,46,10,5330,6690,299.885
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,RBFS,informed,False,limit,0,0,20275,130782,3000.116
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,Weighted A* (w=1.5),informed,True,solved,46,10,4841,8357,239.353
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,HC (steepest),local,False,local_optimum,14,2,3,20,0.375
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,Simulated Annealing,local,True,solved,74,24,24,24,0.414
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,Local Beam,local,True,solved,53,9,106,447,8.737
+22,"[2, 0, 0, 2, 0, 0, 2, 0, 2, 0]",8,Genetic Algorithm,evolutionary,True,solved,50,10,2240,0,495.88
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,BFS,uninformed,False,limit,0,0,30372,48602,2000.036
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,UCS,uninformed,False,limit,0,0,24962,59686,2000.028
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,DFS,uninformed,True,solved,110,24,24,117,1.019
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,IDDFS,uninformed,False,limit,0,0,26431,204718,2000.211
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,Greedy Best-First,informed,True,solved,79,11,12,72,1.834
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,A* (cut_bound),informed,True,solved,57,11,51996,78754,2526.037
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,A* (network_bound),informed,False,limit,0,0,44000,71623,3000.005
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,RBFS,informed,False,limit,0,0,15686,132321,3000.195
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,Weighted A* (w=1.5),informed,True,solved,57,11,27371,59731,1716.023
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,HC (steepest),local,False,local_optimum,37,5,6,46,0.994
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,Simulated Annealing,local,True,solved,81,15,15,15,0.319
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,Local Beam,local,True,solved,74,10,124,580,17.6
+33,"[1, 2, 2, 0, 2, 2, 2, 0, 2, 2]",15,Genetic Algorithm,evolutionary,True,solved,76,12,2880,0,837.871
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,BFS,uninformed,True,solved,48,10,1103,1211,39.868
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,UCS,uninformed,True,solved,47,13,1258,1307,45.024
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,DFS,uninformed,True,solved,53,15,15,37,0.256
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,IDDFS,uninformed,False,limit,0,0,50000,195302,1615.821
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,Greedy Best-First,informed,True,solved,48,10,14,43,0.749
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,A* (cut_bound),informed,True,solved,47,13,761,837,15.933
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,A* (network_bound),informed,True,solved,47,13,757,863,23.792
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,RBFS,informed,False,limit,0,0,40224,155977,3000.04
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,Weighted A* (w=1.5),informed,True,solved,47,13,851,1240,24.465
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,HC (steepest),local,False,local_optimum,8,2,3,12,0.235
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,Simulated Annealing,local,True,solved,55,15,15,15,0.249
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,Local Beam,local,True,solved,48,10,118,292,6.157
+44,"[1, 1, 2, 0, 0, 0, 0, 0, 0, 1]",5,Genetic Algorithm,evolutionary,True,solved,49,11,2080,0,406.127
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,BFS,uninformed,True,solved,50,8,7612,14522,547.918
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,UCS,uninformed,False,limit,0,0,27814,52001,2000.008
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,DFS,uninformed,True,solved,91,19,19,99,0.847
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,IDDFS,uninformed,False,limit,0,0,27277,205826,2000.181
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,Greedy Best-First,informed,True,solved,51,9,9,57,1.221
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,A* (cut_bound),informed,True,solved,49,9,22957,36957,953.227
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,A* (network_bound),informed,True,solved,49,9,19153,33494,1306.283
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,RBFS,informed,False,limit,0,0,18516,134499,3000.093
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,Weighted A* (w=1.5),informed,True,solved,49,9,8926,22726,564.58
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,HC (steepest),local,False,local_optimum,31,5,6,41,0.915
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,Simulated Annealing,local,True,solved,74,14,14,14,0.35
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,Local Beam,local,True,solved,50,8,91,398,9.659
+55,"[0, 2, 0, 2, 2, 2, 0, 1, 2, 2]",13,Genetic Algorithm,evolutionary,True,solved,55,9,2320,0,474.887
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,BFS,uninformed,True,solved,39,7,1297,2246,66.88
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,UCS,uninformed,True,solved,39,7,5544,7527,263.345
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,DFS,uninformed,True,solved,66,18,18,66,0.528
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,IDDFS,uninformed,False,limit,0,0,37626,211059,2000.413
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,Greedy Best-First,informed,True,solved,41,7,8,44,3.345
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,A* (cut_bound),informed,True,solved,39,7,3073,4885,104.108
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,A* (network_bound),informed,True,solved,39,7,2671,4470,135.202
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,RBFS,informed,False,limit,0,0,25391,155226,3000.077
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,Weighted A* (w=1.5),informed,True,solved,39,7,1203,2795,62.741
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,HC (steepest),local,False,local_optimum,25,5,6,36,0.655
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,Simulated Annealing,local,True,solved,64,16,16,16,0.27
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,Local Beam,local,True,solved,39,7,74,288,5.546
+66,"[0, 1, 0, 1, 0, 2, 1, 2, 2, 1]",10,Genetic Algorithm,evolutionary,True,solved,46,8,2240,0,406.501
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,BFS,uninformed,True,solved,55,9,11221,16646,602.146
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,UCS,uninformed,True,solved,49,11,25616,32439,1418.749
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,DFS,uninformed,True,solved,75,17,17,80,0.738
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,IDDFS,uninformed,False,limit,0,0,31222,209373,2000.203
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,Greedy Best-First,informed,True,solved,57,11,11,61,1.33
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,A* (cut_bound),informed,True,solved,49,11,14948,19410,548.163
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,A* (network_bound),informed,True,solved,49,11,14203,18752,750.599
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,RBFS,informed,False,limit,0,0,19012,138723,3000.216
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,Weighted A* (w=1.5),informed,True,solved,49,11,11794,21077,588.194
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,HC (steepest),local,False,local_optimum,26,4,5,35,0.836
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,Simulated Annealing,local,True,solved,73,23,23,23,0.471
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,Local Beam,local,True,solved,55,9,107,460,10.129
+77,"[2, 0, 0, 2, 0, 1, 1, 2, 0, 2]",10,Genetic Algorithm,evolutionary,True,solved,55,13,2080,0,533.131
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,BFS,uninformed,True,solved,61,9,10880,18010,656.686
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,UCS,uninformed,False,limit,0,0,31541,47153,2000.025
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,DFS,uninformed,True,solved,104,24,24,107,0.885
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,IDDFS,uninformed,False,limit,0,0,33790,207137,2000.293
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,Greedy Best-First,informed,True,solved,61,9,9,51,1.194
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,A* (cut_bound),informed,True,solved,56,10,21058,33104,862.278
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,A* (network_bound),informed,True,solved,56,10,18050,30242,1146.523
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,RBFS,informed,False,limit,0,0,21330,139483,3000.064
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,Weighted A* (w=1.5),informed,True,solved,56,10,10656,21843,579.524
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,HC (steepest),local,False,local_optimum,42,6,7,42,0.979
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,Simulated Annealing,local,True,solved,84,16,16,16,0.374
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,Local Beam,local,True,solved,65,9,107,401,11.048
+88,"[1, 0, 2, 2, 1, 2, 2, 2, 0, 2]",14,Genetic Algorithm,evolutionary,True,solved,62,10,2240,0,561.739
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,BFS,uninformed,True,solved,41,7,975,1409,37.107
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,UCS,uninformed,True,solved,37,9,1969,2394,85.515
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,DFS,uninformed,True,solved,54,14,14,50,0.343
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,IDDFS,uninformed,True,solved,41,7,37448,182467,1637.079
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,Greedy Best-First,informed,True,solved,41,7,8,35,0.619
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,A* (cut_bound),informed,True,solved,37,9,1288,1864,37.216
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,A* (network_bound),informed,True,solved,37,9,1167,1806,64.372
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,RBFS,informed,False,limit,0,0,30521,164967,3000.048
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,Weighted A* (w=1.5),informed,True,solved,37,9,626,1344,25.566
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,HC (steepest),local,False,local_optimum,25,5,6,29,0.597
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,Simulated Annealing,local,True,solved,50,10,10,10,0.208
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,Local Beam,local,True,solved,45,7,73,228,5.025
+99,"[1, 0, 0, 0, 2, 0, 1, 2, 1, 2]",9,Genetic Algorithm,evolutionary,True,solved,45,9,2080,0,351.672
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,BFS,uninformed,True,solved,61,9,8714,13905,479.818
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,UCS,uninformed,True,solved,53,13,26441,34257,1520.86
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,DFS,uninformed,True,solved,84,20,20,87,0.732
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,IDDFS,uninformed,False,limit,0,0,34746,216871,2000.225
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,Greedy Best-First,informed,True,solved,61,9,9,40,0.831
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,A* (cut_bound),informed,True,solved,53,13,14051,18857,537.812
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,A* (network_bound),informed,True,solved,53,13,13142,18406,796.249
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,RBFS,informed,False,limit,0,0,19513,124865,3000.61
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,Weighted A* (w=1.5),informed,True,solved,53,13,10030,18708,553.033
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,HC (steepest),local,False,local_optimum,37,5,6,31,1.023
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,Simulated Annealing,local,True,solved,90,28,28,28,0.844
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,Local Beam,local,True,solved,61,9,105,354,12.528
+111,"[2, 0, 2, 1, 1, 2, 0, 0, 1, 0]",9,Genetic Algorithm,evolutionary,True,solved,59,11,3360,0,833.395

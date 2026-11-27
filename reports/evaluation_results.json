@@ -1,0 +1,4674 @@
+{
+  "evaluation": {
+    "instances": [
+      {
+        "instance": 1,
+        "boxes": [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 46,
+        "optimal_moves": 8,
+        "optimal_nodes": 4528,
+        "ga_solved": true,
+        "ga_cost": 57,
+        "ga_moves": 15,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 998.52,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2391,
+        "ga_opt_ratio": 1.2391,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 2,
+        "boxes": [
+          0,
+          2,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 51,
+        "optimal_moves": 11,
+        "optimal_nodes": 11664,
+        "ga_solved": true,
+        "ga_cost": 63,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 979.56,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2353,
+        "ga_opt_ratio": 1.2353,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 3,
+        "boxes": [
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "total_sand": 5,
+        "optimal_solved": true,
+        "optimal_cost": 47,
+        "optimal_moves": 13,
+        "optimal_nodes": 757,
+        "ga_solved": true,
+        "ga_cost": 49,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 671.26,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0426,
+        "ga_opt_ratio": 1.0426,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 4,
+        "boxes": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "total_sand": 3,
+        "optimal_solved": true,
+        "optimal_cost": 19,
+        "optimal_moves": 5,
+        "optimal_nodes": 10,
+        "ga_solved": true,
+        "ga_cost": 20,
+        "ga_moves": 6,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 295.66,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0526,
+        "ga_opt_ratio": 1.0526,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 5,
+        "boxes": [
+          2,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 58,
+        "optimal_moves": 14,
+        "optimal_nodes": 24388,
+        "ga_solved": true,
+        "ga_cost": 70,
+        "ga_moves": 14,
+        "ga_nodes": 2160,
+        "ga_elapsed_ms": 1225.94,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2069,
+        "ga_opt_ratio": 1.2069,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 6,
+        "boxes": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 49,
+        "optimal_moves": 13,
+        "optimal_nodes": 1833,
+        "ga_solved": true,
+        "ga_cost": 56,
+        "ga_moves": 16,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1060.18,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1429,
+        "ga_opt_ratio": 1.1429,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 7,
+        "boxes": [
+          1,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 38,
+        "optimal_moves": 8,
+        "optimal_nodes": 3651,
+        "ga_solved": true,
+        "ga_cost": 42,
+        "ga_moves": 6,
+        "ga_nodes": 3760,
+        "ga_elapsed_ms": 1071.69,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1053,
+        "ga_opt_ratio": 1.1053,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 8,
+        "boxes": [
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 42,
+        "optimal_moves": 10,
+        "optimal_nodes": 3428,
+        "ga_solved": true,
+        "ga_cost": 47,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 891.62,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.119,
+        "ga_opt_ratio": 1.119,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 9,
+        "boxes": [
+          1,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 41,
+        "optimal_moves": 9,
+        "optimal_nodes": 3274,
+        "ga_solved": true,
+        "ga_cost": 53,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 813.95,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2927,
+        "ga_opt_ratio": 1.2927,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 10,
+        "boxes": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 43,
+        "optimal_moves": 7,
+        "optimal_nodes": 4024,
+        "ga_solved": true,
+        "ga_cost": 56,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 773.88,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3023,
+        "ga_opt_ratio": 1.3023,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 11,
+        "boxes": [
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 11,
+        "optimal_nodes": 38661,
+        "ga_solved": true,
+        "ga_cost": 71,
+        "ga_moves": 15,
+        "ga_nodes": 3120,
+        "ga_elapsed_ms": 1614.17,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3396,
+        "ga_opt_ratio": 1.3396,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 12,
+        "boxes": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 50,
+        "optimal_moves": 12,
+        "optimal_nodes": 8141,
+        "ga_solved": true,
+        "ga_cost": 58,
+        "ga_moves": 10,
+        "ga_nodes": 3680,
+        "ga_elapsed_ms": 1396.05,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.16,
+        "ga_opt_ratio": 1.16,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 13,
+        "boxes": [
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 54,
+        "optimal_moves": 12,
+        "optimal_nodes": 24664,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 981.36,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2037,
+        "ga_opt_ratio": 1.2037,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 14,
+        "boxes": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 49,
+        "optimal_moves": 9,
+        "optimal_nodes": 19153,
+        "ga_solved": true,
+        "ga_cost": 55,
+        "ga_moves": 9,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 845.06,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1224,
+        "ga_opt_ratio": 1.1224,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 15,
+        "boxes": [
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          0,
+          1,
+          0
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 61,
+        "optimal_moves": 15,
+        "optimal_nodes": 35564,
+        "ga_solved": true,
+        "ga_cost": 81,
+        "ga_moves": 19,
+        "ga_nodes": 2160,
+        "ga_elapsed_ms": 1395.81,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3279,
+        "ga_opt_ratio": 1.3279,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 16,
+        "boxes": [
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 45,
+        "optimal_moves": 11,
+        "optimal_nodes": 4170,
+        "ga_solved": true,
+        "ga_cost": 53,
+        "ga_moves": 9,
+        "ga_nodes": 2480,
+        "ga_elapsed_ms": 820.71,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1778,
+        "ga_opt_ratio": 1.1778,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 17,
+        "boxes": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 50,
+        "optimal_moves": 12,
+        "optimal_nodes": 7719,
+        "ga_solved": true,
+        "ga_cost": 57,
+        "ga_moves": 11,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 1002.19,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.14,
+        "ga_opt_ratio": 1.14,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 18,
+        "boxes": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2,
+          1
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 12,
+        "optimal_nodes": 35081,
+        "ga_solved": true,
+        "ga_cost": 63,
+        "ga_moves": 11,
+        "ga_nodes": 2880,
+        "ga_elapsed_ms": 1238.13,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.125,
+        "ga_opt_ratio": 1.125,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 19,
+        "boxes": [
+          0,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          2,
+          2,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 51,
+        "optimal_moves": 11,
+        "optimal_nodes": 5874,
+        "ga_solved": true,
+        "ga_cost": 54,
+        "ga_moves": 8,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 629.42,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0588,
+        "ga_opt_ratio": 1.0588,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 20,
+        "boxes": [
+          1,
+          1,
+          2,
+          0,
+          0,
+          2,
+          1,
+          1,
+          1,
+          0
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 13,
+        "optimal_nodes": 11213,
+        "ga_solved": true,
+        "ga_cost": 64,
+        "ga_moves": 12,
+        "ga_nodes": 2400,
+        "ga_elapsed_ms": 1042.11,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2075,
+        "ga_opt_ratio": 1.2075,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 21,
+        "boxes": [
+          2,
+          0,
+          2,
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 50,
+        "optimal_moves": 10,
+        "optimal_nodes": 22406,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 10,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 905.42,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.24,
+        "ga_opt_ratio": 1.24,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 22,
+        "boxes": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 50,
+        "optimal_moves": 12,
+        "optimal_nodes": 4890,
+        "ga_solved": true,
+        "ga_cost": 60,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 682.09,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2,
+        "ga_opt_ratio": 1.2,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 23,
+        "boxes": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 61,
+        "optimal_moves": 11,
+        "optimal_nodes": 68742,
+        "ga_solved": true,
+        "ga_cost": 78,
+        "ga_moves": 14,
+        "ga_nodes": 3120,
+        "ga_elapsed_ms": 1827.22,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2787,
+        "ga_opt_ratio": 1.2787,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 24,
+        "boxes": [
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          2,
+          2,
+          0
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 46,
+        "optimal_moves": 12,
+        "optimal_nodes": 8932,
+        "ga_solved": true,
+        "ga_cost": 55,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 895.46,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1957,
+        "ga_opt_ratio": 1.1957,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 25,
+        "boxes": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 39,
+        "optimal_moves": 7,
+        "optimal_nodes": 2671,
+        "ga_solved": true,
+        "ga_cost": 47,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 853.12,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2051,
+        "ga_opt_ratio": 1.2051,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 26,
+        "boxes": [
+          0,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          2,
+          0,
+          0
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 58,
+        "optimal_moves": 12,
+        "optimal_nodes": 39388,
+        "ga_solved": true,
+        "ga_cost": 67,
+        "ga_moves": 11,
+        "ga_nodes": 2400,
+        "ga_elapsed_ms": 1007.01,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1552,
+        "ga_opt_ratio": 1.1552,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 27,
+        "boxes": [
+          2,
+          2,
+          2,
+          2,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 67,
+        "optimal_moves": 13,
+        "optimal_nodes": 51462,
+        "ga_solved": true,
+        "ga_cost": 76,
+        "ga_moves": 12,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 1096.17,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1343,
+        "ga_opt_ratio": 1.1343,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 28,
+        "boxes": [
+          2,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 55,
+        "optimal_moves": 13,
+        "optimal_nodes": 28590,
+        "ga_solved": true,
+        "ga_cost": 66,
+        "ga_moves": 10,
+        "ga_nodes": 3200,
+        "ga_elapsed_ms": 1275.01,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2,
+        "ga_opt_ratio": 1.2,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 29,
+        "boxes": [
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          1,
+          2,
+          1
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 43,
+        "optimal_moves": 7,
+        "optimal_nodes": 9059,
+        "ga_solved": true,
+        "ga_cost": 47,
+        "ga_moves": 7,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 610.96,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.093,
+        "ga_opt_ratio": 1.093,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 30,
+        "boxes": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 47,
+        "optimal_moves": 9,
+        "optimal_nodes": 6170,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 14,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 1071.14,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3191,
+        "ga_opt_ratio": 1.3191,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 31,
+        "boxes": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 51,
+        "optimal_moves": 9,
+        "optimal_nodes": 8596,
+        "ga_solved": true,
+        "ga_cost": 54,
+        "ga_moves": 10,
+        "ga_nodes": 2880,
+        "ga_elapsed_ms": 1140.39,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0588,
+        "ga_opt_ratio": 1.0588,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 32,
+        "boxes": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 48,
+        "optimal_moves": 12,
+        "optimal_nodes": 1578,
+        "ga_solved": true,
+        "ga_cost": 52,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 677.39,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0833,
+        "ga_opt_ratio": 1.0833,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 33,
+        "boxes": [
+          2,
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 54,
+        "optimal_moves": 12,
+        "optimal_nodes": 11692,
+        "ga_solved": true,
+        "ga_cost": 64,
+        "ga_moves": 12,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 895.49,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1852,
+        "ga_opt_ratio": 1.1852,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 34,
+        "boxes": [
+          1,
+          1,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "total_sand": 15,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 12,
+        "optimal_nodes": 27136,
+        "ga_solved": true,
+        "ga_cost": 64,
+        "ga_moves": 10,
+        "ga_nodes": 3040,
+        "ga_elapsed_ms": 1421.63,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1429,
+        "ga_opt_ratio": 1.1429,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 35,
+        "boxes": [
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        "total_sand": 7,
+        "optimal_solved": true,
+        "optimal_cost": 48,
+        "optimal_moves": 12,
+        "optimal_nodes": 3195,
+        "ga_solved": true,
+        "ga_cost": 59,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 867.01,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2292,
+        "ga_opt_ratio": 1.2292,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 36,
+        "boxes": [
+          2,
+          0,
+          0,
+          2,
+          0,
+          1,
+          1,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 49,
+        "optimal_moves": 11,
+        "optimal_nodes": 14203,
+        "ga_solved": true,
+        "ga_cost": 55,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 938.33,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1224,
+        "ga_opt_ratio": 1.1224,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 37,
+        "boxes": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 12,
+        "optimal_nodes": 14627,
+        "ga_solved": true,
+        "ga_cost": 67,
+        "ga_moves": 15,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1109.69,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1964,
+        "ga_opt_ratio": 1.1964,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 38,
+        "boxes": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          1
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 20,
+        "optimal_moves": 4,
+        "optimal_nodes": 57,
+        "ga_solved": true,
+        "ga_cost": 20,
+        "ga_moves": 4,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 254.36,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0,
+        "ga_opt_ratio": 1.0,
+        "ga_is_optimal": true
+      },
+      {
+        "instance": 39,
+        "boxes": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 52,
+        "optimal_moves": 12,
+        "optimal_nodes": 13592,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 853.56,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.25,
+        "ga_opt_ratio": 1.25,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 40,
+        "boxes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 54,
+        "optimal_moves": 12,
+        "optimal_nodes": 18272,
+        "ga_solved": true,
+        "ga_cost": 55,
+        "ga_moves": 11,
+        "ga_nodes": 2800,
+        "ga_elapsed_ms": 1328.57,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0185,
+        "ga_opt_ratio": 1.0185,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 41,
+        "boxes": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          1
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 52,
+        "optimal_moves": 10,
+        "optimal_nodes": 14718,
+        "ga_solved": true,
+        "ga_cost": 68,
+        "ga_moves": 12,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 1037.38,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3077,
+        "ga_opt_ratio": 1.3077,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 42,
+        "boxes": [
+          1,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 11,
+        "optimal_nodes": 7194,
+        "ga_solved": true,
+        "ga_cost": 53,
+        "ga_moves": 11,
+        "ga_nodes": 3680,
+        "ga_elapsed_ms": 1309.97,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0,
+        "ga_opt_ratio": 1.0,
+        "ga_is_optimal": true
+      },
+      {
+        "instance": 43,
+        "boxes": [
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 15,
+        "optimal_nodes": 14549,
+        "ga_solved": true,
+        "ga_cost": 68,
+        "ga_moves": 14,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 1093.71,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.283,
+        "ga_opt_ratio": 1.283,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 44,
+        "boxes": [
+          0,
+          2,
+          0,
+          2,
+          0,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 45,
+        "optimal_moves": 7,
+        "optimal_nodes": 9071,
+        "ga_solved": true,
+        "ga_cost": 54,
+        "ga_moves": 8,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 702.54,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2,
+        "ga_opt_ratio": 1.2,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 45,
+        "boxes": [
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 48,
+        "optimal_moves": 8,
+        "optimal_nodes": 7449,
+        "ga_solved": true,
+        "ga_cost": 55,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 823.14,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1458,
+        "ga_opt_ratio": 1.1458,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 46,
+        "boxes": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 34,
+        "optimal_moves": 8,
+        "optimal_nodes": 445,
+        "ga_solved": true,
+        "ga_cost": 34,
+        "ga_moves": 8,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 461.06,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0,
+        "ga_opt_ratio": 1.0,
+        "ga_is_optimal": true
+      },
+      {
+        "instance": 47,
+        "boxes": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 10,
+        "optimal_nodes": 18050,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 10,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 921.5,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1071,
+        "ga_opt_ratio": 1.1071,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 48,
+        "boxes": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          1,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 54,
+        "optimal_moves": 12,
+        "optimal_nodes": 26211,
+        "ga_solved": true,
+        "ga_cost": 61,
+        "ga_moves": 15,
+        "ga_nodes": 3920,
+        "ga_elapsed_ms": 2320.4,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1296,
+        "ga_opt_ratio": 1.1296,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 49,
+        "boxes": [
+          0,
+          0,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          2,
+          0
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 46,
+        "optimal_moves": 8,
+        "optimal_nodes": 5006,
+        "ga_solved": true,
+        "ga_cost": 50,
+        "ga_moves": 8,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 866.73,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.087,
+        "ga_opt_ratio": 1.087,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 50,
+        "boxes": [
+          0,
+          0,
+          2,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          0
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 48,
+        "optimal_moves": 8,
+        "optimal_nodes": 4242,
+        "ga_solved": true,
+        "ga_cost": 58,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 837.9,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2083,
+        "ga_opt_ratio": 1.2083,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 51,
+        "boxes": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 12,
+        "optimal_nodes": 15122,
+        "ga_solved": true,
+        "ga_cost": 72,
+        "ga_moves": 12,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 990.42,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2857,
+        "ga_opt_ratio": 1.2857,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 52,
+        "boxes": [
+          2,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 57,
+        "optimal_moves": 13,
+        "optimal_nodes": 2758,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 872.31,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1404,
+        "ga_opt_ratio": 1.1404,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 53,
+        "boxes": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 42,
+        "optimal_moves": 10,
+        "optimal_nodes": 1773,
+        "ga_solved": true,
+        "ga_cost": 45,
+        "ga_moves": 11,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 835.99,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0714,
+        "ga_opt_ratio": 1.0714,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 54,
+        "boxes": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 57,
+        "optimal_moves": 11,
+        "optimal_nodes": 17765,
+        "ga_solved": true,
+        "ga_cost": 66,
+        "ga_moves": 14,
+        "ga_nodes": 2160,
+        "ga_elapsed_ms": 1027.04,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1579,
+        "ga_opt_ratio": 1.1579,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 55,
+        "boxes": [
+          1,
+          2,
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 60,
+        "optimal_moves": 12,
+        "optimal_nodes": 31666,
+        "ga_solved": true,
+        "ga_cost": 68,
+        "ga_moves": 12,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 973.09,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1333,
+        "ga_opt_ratio": 1.1333,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 56,
+        "boxes": [
+          0,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 13,
+        "optimal_nodes": 26344,
+        "ga_solved": true,
+        "ga_cost": 71,
+        "ga_moves": 13,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 1108.17,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3396,
+        "ga_opt_ratio": 1.3396,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 57,
+        "boxes": [
+          1,
+          2,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1,
+          0
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 14,
+        "optimal_nodes": 22208,
+        "ga_solved": true,
+        "ga_cost": 69,
+        "ga_moves": 13,
+        "ga_nodes": 2960,
+        "ga_elapsed_ms": 1351.77,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2321,
+        "ga_opt_ratio": 1.2321,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 58,
+        "boxes": [
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          1,
+          2,
+          1,
+          2
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 37,
+        "optimal_moves": 9,
+        "optimal_nodes": 1167,
+        "ga_solved": true,
+        "ga_cost": 45,
+        "ga_moves": 9,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 573.59,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2162,
+        "ga_opt_ratio": 1.2162,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 59,
+        "boxes": [
+          0,
+          1,
+          2,
+          2,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 59,
+        "optimal_moves": 11,
+        "optimal_nodes": 20201,
+        "ga_solved": true,
+        "ga_cost": 68,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 830.96,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1525,
+        "ga_opt_ratio": 1.1525,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 60,
+        "boxes": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 10,
+        "optimal_nodes": 12589,
+        "ga_solved": true,
+        "ga_cost": 66,
+        "ga_moves": 12,
+        "ga_nodes": 4000,
+        "ga_elapsed_ms": 1780.15,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1786,
+        "ga_opt_ratio": 1.1786,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 61,
+        "boxes": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          1,
+          2,
+          1,
+          0,
+          1
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 50,
+        "optimal_moves": 12,
+        "optimal_nodes": 22609,
+        "ga_solved": true,
+        "ga_cost": 69,
+        "ga_moves": 13,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 966.92,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.38,
+        "ga_opt_ratio": 1.38,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 62,
+        "boxes": [
+          2,
+          1,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          1,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 60,
+        "optimal_moves": 14,
+        "optimal_nodes": 42161,
+        "ga_solved": true,
+        "ga_cost": 83,
+        "ga_moves": 17,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1322.2,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3833,
+        "ga_opt_ratio": 1.3833,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 63,
+        "boxes": [
+          2,
+          2,
+          2,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 60,
+        "optimal_moves": 14,
+        "optimal_nodes": 48468,
+        "ga_solved": true,
+        "ga_cost": 78,
+        "ga_moves": 16,
+        "ga_nodes": 2800,
+        "ga_elapsed_ms": 1798.66,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.3,
+        "ga_opt_ratio": 1.3,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 64,
+        "boxes": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 58,
+        "optimal_moves": 14,
+        "optimal_nodes": 22754,
+        "ga_solved": true,
+        "ga_cost": 74,
+        "ga_moves": 14,
+        "ga_nodes": 2240,
+        "ga_elapsed_ms": 1225.73,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2759,
+        "ga_opt_ratio": 1.2759,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 65,
+        "boxes": [
+          2,
+          2,
+          0,
+          2,
+          2,
+          0,
+          2,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 65,
+        "optimal_moves": 11,
+        "optimal_nodes": 65017,
+        "ga_solved": true,
+        "ga_cost": 80,
+        "ga_moves": 14,
+        "ga_nodes": 2480,
+        "ga_elapsed_ms": 1524.77,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2308,
+        "ga_opt_ratio": 1.2308,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 66,
+        "boxes": [
+          0,
+          1,
+          2,
+          2,
+          1,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 51,
+        "optimal_moves": 11,
+        "optimal_nodes": 11452,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 14,
+        "ga_nodes": 2640,
+        "ga_elapsed_ms": 1424.31,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2157,
+        "ga_opt_ratio": 1.2157,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 67,
+        "boxes": [
+          0,
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "total_sand": 7,
+        "optimal_solved": true,
+        "optimal_cost": 49,
+        "optimal_moves": 13,
+        "optimal_nodes": 3362,
+        "ga_solved": true,
+        "ga_cost": 54,
+        "ga_moves": 10,
+        "ga_nodes": 2800,
+        "ga_elapsed_ms": 1004.55,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.102,
+        "ga_opt_ratio": 1.102,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 68,
+        "boxes": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 46,
+        "optimal_moves": 12,
+        "optimal_nodes": 3871,
+        "ga_solved": true,
+        "ga_cost": 51,
+        "ga_moves": 9,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 735.47,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1087,
+        "ga_opt_ratio": 1.1087,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 69,
+        "boxes": [
+          2,
+          1,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 52,
+        "optimal_moves": 10,
+        "optimal_nodes": 8942,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 15,
+        "ga_nodes": 3200,
+        "ga_elapsed_ms": 1755.78,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.25,
+        "ga_opt_ratio": 1.25,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 70,
+        "boxes": [
+          2,
+          0,
+          2,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 13,
+        "optimal_nodes": 13142,
+        "ga_solved": true,
+        "ga_cost": 64,
+        "ga_moves": 10,
+        "ga_nodes": 2400,
+        "ga_elapsed_ms": 935.17,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2075,
+        "ga_opt_ratio": 1.2075,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 71,
+        "boxes": [
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 71,
+        "optimal_moves": 13,
+        "optimal_nodes": 71660,
+        "ga_solved": true,
+        "ga_cost": 88,
+        "ga_moves": 14,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1255.43,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2394,
+        "ga_opt_ratio": 1.2394,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 72,
+        "boxes": [
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          1
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 51,
+        "optimal_moves": 11,
+        "optimal_nodes": 13326,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 14,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1093.23,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2157,
+        "ga_opt_ratio": 1.2157,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 73,
+        "boxes": [
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 35,
+        "optimal_moves": 7,
+        "optimal_nodes": 1234,
+        "ga_solved": true,
+        "ga_cost": 45,
+        "ga_moves": 9,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 660.14,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2857,
+        "ga_opt_ratio": 1.2857,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 74,
+        "boxes": [
+          2,
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 56,
+        "optimal_moves": 10,
+        "optimal_nodes": 7157,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 9,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 820.24,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1607,
+        "ga_opt_ratio": 1.1607,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 75,
+        "boxes": [
+          2,
+          1,
+          2,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 62,
+        "optimal_moves": 10,
+        "optimal_nodes": 49399,
+        "ga_solved": true,
+        "ga_cost": 66,
+        "ga_moves": 12,
+        "ga_nodes": 2480,
+        "ga_elapsed_ms": 1342.55,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0645,
+        "ga_opt_ratio": 1.0645,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 76,
+        "boxes": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          2
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 30,
+        "optimal_moves": 8,
+        "optimal_nodes": 254,
+        "ga_solved": true,
+        "ga_cost": 32,
+        "ga_moves": 6,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 407.82,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0667,
+        "ga_opt_ratio": 1.0667,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 77,
+        "boxes": [
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          2,
+          2,
+          1,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 9,
+        "optimal_nodes": 13880,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 873.76,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1698,
+        "ga_opt_ratio": 1.1698,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 78,
+        "boxes": [
+          2,
+          0,
+          2,
+          1,
+          2,
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 11,
+        "optimal_nodes": 28733,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 11,
+        "ga_nodes": 3840,
+        "ga_elapsed_ms": 1737.92,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2264,
+        "ga_opt_ratio": 1.2264,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 79,
+        "boxes": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 60,
+        "optimal_moves": 10,
+        "optimal_nodes": 14662,
+        "ga_solved": true,
+        "ga_cost": 72,
+        "ga_moves": 12,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 1001.4,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2,
+        "ga_opt_ratio": 1.2,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 80,
+        "boxes": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          0,
+          2,
+          1
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 52,
+        "optimal_moves": 14,
+        "optimal_nodes": 14020,
+        "ga_solved": true,
+        "ga_cost": 61,
+        "ga_moves": 11,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 1064.07,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1731,
+        "ga_opt_ratio": 1.1731,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 81,
+        "boxes": [
+          1,
+          1,
+          0,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 52,
+        "optimal_moves": 10,
+        "optimal_nodes": 19497,
+        "ga_solved": true,
+        "ga_cost": 60,
+        "ga_moves": 10,
+        "ga_nodes": 3360,
+        "ga_elapsed_ms": 1507.94,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1538,
+        "ga_opt_ratio": 1.1538,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 82,
+        "boxes": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 20,
+        "optimal_moves": 4,
+        "optimal_nodes": 51,
+        "ga_solved": true,
+        "ga_cost": 24,
+        "ga_moves": 4,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 336.59,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2,
+        "ga_opt_ratio": 1.2,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 83,
+        "boxes": [
+          2,
+          1,
+          0,
+          2,
+          1,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 58,
+        "optimal_moves": 12,
+        "optimal_nodes": 26042,
+        "ga_solved": true,
+        "ga_cost": 74,
+        "ga_moves": 12,
+        "ga_nodes": 3360,
+        "ga_elapsed_ms": 1705.54,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2759,
+        "ga_opt_ratio": 1.2759,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 84,
+        "boxes": [
+          2,
+          0,
+          2,
+          0,
+          2,
+          1,
+          2,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 49,
+        "optimal_moves": 9,
+        "optimal_nodes": 22024,
+        "ga_solved": true,
+        "ga_cost": 62,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1568.97,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2653,
+        "ga_opt_ratio": 1.2653,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 85,
+        "boxes": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 58,
+        "optimal_moves": 16,
+        "optimal_nodes": 11777,
+        "ga_solved": true,
+        "ga_cost": 68,
+        "ga_moves": 14,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1265.23,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1724,
+        "ga_opt_ratio": 1.1724,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 86,
+        "boxes": [
+          0,
+          2,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 46,
+        "optimal_moves": 10,
+        "optimal_nodes": 5693,
+        "ga_solved": true,
+        "ga_cost": 56,
+        "ga_moves": 16,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 1381.36,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2174,
+        "ga_opt_ratio": 1.2174,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 87,
+        "boxes": [
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 39,
+        "optimal_moves": 7,
+        "optimal_nodes": 1622,
+        "ga_solved": true,
+        "ga_cost": 44,
+        "ga_moves": 8,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 603.55,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1282,
+        "ga_opt_ratio": 1.1282,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 88,
+        "boxes": [
+          1,
+          2,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0
+        ],
+        "total_sand": 13,
+        "optimal_solved": true,
+        "optimal_cost": 59,
+        "optimal_moves": 11,
+        "optimal_nodes": 55708,
+        "ga_solved": true,
+        "ga_cost": 65,
+        "ga_moves": 11,
+        "ga_nodes": 2960,
+        "ga_elapsed_ms": 1452.58,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1017,
+        "ga_opt_ratio": 1.1017,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 89,
+        "boxes": [
+          1,
+          0,
+          2,
+          2,
+          2,
+          0,
+          0,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 48,
+        "optimal_moves": 10,
+        "optimal_nodes": 6504,
+        "ga_solved": true,
+        "ga_cost": 74,
+        "ga_moves": 14,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1209.68,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.5417,
+        "ga_opt_ratio": 1.5417,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 90,
+        "boxes": [
+          0,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "total_sand": 6,
+        "optimal_solved": true,
+        "optimal_cost": 42,
+        "optimal_moves": 8,
+        "optimal_nodes": 1184,
+        "ga_solved": true,
+        "ga_cost": 46,
+        "ga_moves": 10,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 814.04,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.0952,
+        "ga_opt_ratio": 1.0952,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 91,
+        "boxes": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          2,
+          2,
+          2,
+          0,
+          2
+        ],
+        "total_sand": 14,
+        "optimal_solved": true,
+        "optimal_cost": 59,
+        "optimal_moves": 11,
+        "optimal_nodes": 31760,
+        "ga_solved": true,
+        "ga_cost": 73,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1159.17,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2373,
+        "ga_opt_ratio": 1.2373,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 92,
+        "boxes": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "total_sand": 15,
+        "optimal_solved": true,
+        "optimal_cost": 59,
+        "optimal_moves": 11,
+        "optimal_nodes": 23854,
+        "ga_solved": true,
+        "ga_cost": 73,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 945.99,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2373,
+        "ga_opt_ratio": 1.2373,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 93,
+        "boxes": [
+          1,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2,
+          0,
+          1
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 58,
+        "optimal_moves": 10,
+        "optimal_nodes": 18940,
+        "ga_solved": true,
+        "ga_cost": 66,
+        "ga_moves": 12,
+        "ga_nodes": 3520,
+        "ga_elapsed_ms": 1834.18,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1379,
+        "ga_opt_ratio": 1.1379,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 94,
+        "boxes": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "total_sand": 11,
+        "optimal_solved": true,
+        "optimal_cost": 62,
+        "optimal_moves": 16,
+        "optimal_nodes": 35878,
+        "ga_solved": true,
+        "ga_cost": 77,
+        "ga_moves": 15,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 1355.13,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2419,
+        "ga_opt_ratio": 1.2419,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 95,
+        "boxes": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          0,
+          2,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 15,
+        "optimal_nodes": 17369,
+        "ga_solved": true,
+        "ga_cost": 59,
+        "ga_moves": 15,
+        "ga_nodes": 2320,
+        "ga_elapsed_ms": 1294.87,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1132,
+        "ga_opt_ratio": 1.1132,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 96,
+        "boxes": [
+          0,
+          1,
+          2,
+          0,
+          0,
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "total_sand": 12,
+        "optimal_solved": true,
+        "optimal_cost": 50,
+        "optimal_moves": 10,
+        "optimal_nodes": 9828,
+        "ga_solved": true,
+        "ga_cost": 51,
+        "ga_moves": 9,
+        "ga_nodes": 2880,
+        "ga_elapsed_ms": 1042.85,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.02,
+        "ga_opt_ratio": 1.02,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 97,
+        "boxes": [
+          0,
+          1,
+          2,
+          0,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "total_sand": 8,
+        "optimal_solved": true,
+        "optimal_cost": 43,
+        "optimal_moves": 13,
+        "optimal_nodes": 3912,
+        "ga_solved": true,
+        "ga_cost": 50,
+        "ga_moves": 10,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 786.45,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.1628,
+        "ga_opt_ratio": 1.1628,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 98,
+        "boxes": [
+          0,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "total_sand": 15,
+        "optimal_solved": true,
+        "optimal_cost": 53,
+        "optimal_moves": 9,
+        "optimal_nodes": 26889,
+        "ga_solved": true,
+        "ga_cost": 66,
+        "ga_moves": 12,
+        "ga_nodes": 2160,
+        "ga_elapsed_ms": 1093.58,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2453,
+        "ga_opt_ratio": 1.2453,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 99,
+        "boxes": [
+          2,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        "total_sand": 9,
+        "optimal_solved": true,
+        "optimal_cost": 46,
+        "optimal_moves": 10,
+        "optimal_nodes": 3154,
+        "ga_solved": true,
+        "ga_cost": 56,
+        "ga_moves": 12,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 863.81,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2174,
+        "ga_opt_ratio": 1.2174,
+        "ga_is_optimal": false
+      },
+      {
+        "instance": 100,
+        "boxes": [
+          1,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        "total_sand": 10,
+        "optimal_solved": true,
+        "optimal_cost": 44,
+        "optimal_moves": 10,
+        "optimal_nodes": 4365,
+        "ga_solved": true,
+        "ga_cost": 53,
+        "ga_moves": 11,
+        "ga_nodes": 2080,
+        "ga_elapsed_ms": 816.02,
+        "ga_first_solved_gen": 0,
+        "ga_opt_ratio_all": 1.2045,
+        "ga_opt_ratio": 1.2045,
+        "ga_is_optimal": false
+      }
+    ],
+    "summary": {
+      "total_instances": 100,
+      "optimal_baseline_solved": 100,
+      "ga_success_count": 100,
+      "ga_success_rate_pct": 100.0,
+      "ga_optimal_among_successes_count": 3,
+      "ga_optimal_among_successes_pct": 3.0,
+      "mean_ratio_all_100": 1.1851,
+      "median_ratio_all_100": 1.1961,
+      "mean_ratio_solved_only": 1.1851,
+      "median_ratio_solved_only": 1.1961,
+      "mean_optimal_cost": 50.47,
+      "mean_ga_cost_solved": 60.02,
+      "unsolved_cost_convention": "Executed valid-prefix step_cost sum of best chromosome (recorded even when goal not reached)."
+    }
+  },
+  "multi_algorithm": [
+    {
+      "algorithm": "BFS",
+      "category": "uninformed",
+      "solved": 23,
+      "total": 25,
+      "solve_rate_pct": 92.0,
+      "mean_cost_solved": 51.91,
+      "mean_nodes_all": 8080.4,
+      "mean_nodes_solved": 6964.8,
+      "mean_time_ms": 523.95,
+      "mean_b_star": 2.5469
+    },
+    {
+      "algorithm": "UCS",
+      "category": "uninformed",
+      "solved": 16,
+      "total": 25,
+      "solve_rate_pct": 64.0,
+      "mean_cost_solved": 44.31,
+      "mean_nodes_all": 12519.3,
+      "mean_nodes_solved": 8790.1,
+      "mean_time_ms": 856.57,
+      "mean_b_star": 2.3142
+    },
+    {
+      "algorithm": "DFS",
+      "category": "uninformed",
+      "solved": 25,
+      "total": 25,
+      "solve_rate_pct": 100.0,
+      "mean_cost_solved": 76.48,
+      "mean_nodes_all": 19.0,
+      "mean_nodes_solved": 19.0,
+      "mean_time_ms": 0.64,
+      "mean_b_star": 1.0
+    },
+    {
+      "algorithm": "IDDFS",
+      "category": "uninformed",
+      "solved": 2,
+      "total": 25,
+      "solve_rate_pct": 8.0,
+      "mean_cost_solved": 30.5,
+      "mean_nodes_all": 21909.2,
+      "mean_nodes_solved": 5895,
+      "mean_time_ms": 1413.23,
+      "mean_b_star": 3.398
+    },
+    {
+      "algorithm": "Greedy (network_bound)",
+      "category": "informed",
+      "solved": 25,
+      "total": 25,
+      "solve_rate_pct": 100.0,
+      "mean_cost_solved": 54.68,
+      "mean_nodes_all": 9.4,
+      "mean_nodes_solved": 9.4,
+      "mean_time_ms": 1.01,
+      "mean_b_star": 1.0085
+    },
+    {
+      "algorithm": "A* (cut_bound)",
+      "category": "informed",
+      "solved": 21,
+      "total": 25,
+      "solve_rate_pct": 84.0,
+      "mean_cost_solved": 46.24,
+      "mean_nodes_all": 12676.2,
+      "mean_nodes_solved": 9174.6,
+      "mean_time_ms": 1096.76,
+      "mean_b_star": 2.2106
+    },
+    {
+      "algorithm": "A* (network_bound)",
+      "category": "informed",
+      "solved": 21,
+      "total": 25,
+      "solve_rate_pct": 84.0,
+      "mean_cost_solved": 46.24,
+      "mean_nodes_all": 10760.0,
+      "mean_nodes_solved": 8447.1,
+      "mean_time_ms": 1232.04,
+      "mean_b_star": 2.188
+    },
+    {
+      "algorithm": "RBFS (network_bound)",
+      "category": "informed",
+      "solved": 1,
+      "total": 25,
+      "solve_rate_pct": 4.0,
+      "mean_cost_solved": 19,
+      "mean_nodes_all": 18731.2,
+      "mean_nodes_solved": 66,
+      "mean_time_ms": 2880.18,
+      "mean_b_star": 2.0302
+    },
+    {
+      "algorithm": "Weighted A* (w=1.5)",
+      "category": "informed",
+      "solved": 21,
+      "total": 25,
+      "solve_rate_pct": 84.0,
+      "mean_cost_solved": 46.24,
+      "mean_nodes_all": 9555.3,
+      "mean_nodes_solved": 6667.2,
+      "mean_time_ms": 1059.38,
+      "mean_b_star": 2.0792
+    },
+    {
+      "algorithm": "HC (Steepest)",
+      "category": "local",
+      "solved": 2,
+      "total": 25,
+      "solve_rate_pct": 8.0,
+      "mean_cost_solved": 30.5,
+      "mean_nodes_all": 5.6,
+      "mean_nodes_solved": 5.5,
+      "mean_time_ms": 0.84,
+      "mean_b_star": 1.0
+    },
+    {
+      "algorithm": "Simulated Annealing",
+      "category": "local",
+      "solved": 25,
+      "total": 25,
+      "solve_rate_pct": 100.0,
+      "mean_cost_solved": 76.64,
+      "mean_nodes_all": 20.4,
+      "mean_nodes_solved": 20.4,
+      "mean_time_ms": 0.5,
+      "mean_b_star": 1.0005
+    },
+    {
+      "algorithm": "Local Beam (k=16)",
+      "category": "local",
+      "solved": 25,
+      "total": 25,
+      "solve_rate_pct": 100.0,
+      "mean_cost_solved": 54.08,
+      "mean_nodes_all": 96.8,
+      "mean_nodes_solved": 96.8,
+      "mean_time_ms": 11.0,
+      "mean_b_star": 1.5125
+    },
+    {
+      "algorithm": "Genetic Algorithm",
+      "category": "evolutionary",
+      "solved": 25,
+      "total": 25,
+      "solve_rate_pct": 100.0,
+      "mean_cost_solved": 57.44,
+      "mean_nodes_all": 2390.4,
+      "mean_nodes_solved": 2390.4,
+      "mean_time_ms": 1214.56,
+      "mean_b_star": 1.9848
+    }
+  ],
+  "ablation": {
+    "large_constant_sensitivity": [
+      {
+        "large_constant": 200,
+        "solved": 9,
+        "total": 20,
+        "solve_rate_pct": 45.0,
+        "mean_cost": 49.44
+      },
+      {
+        "large_constant": 1000,
+        "solved": 9,
+        "total": 20,
+        "solve_rate_pct": 45.0,
+        "mean_cost": 49.44
+      },
+      {
+        "large_constant": 10000,
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 56.7
+      },
+      {
+        "large_constant": 50000,
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 56.7
+      }
+    ],
+    "operator_ablation": [
+      {
+        "config": "4-Tourn + 2-Pt + Point (Resample)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 56.7
+      },
+      {
+        "config": "4-Tourn + 1-Pt + Point (Resample)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 56.75
+      },
+      {
+        "config": "Roulette + 2-Pt + Point (Resample)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 55.15
+      },
+      {
+        "config": "4-Tourn + 2-Pt + Swap (Resample)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 53.75
+      },
+      {
+        "config": "4-Tourn + 2-Pt + Reverse (Resample)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 54.95
+      },
+      {
+        "config": "4-Tourn + 2-Pt + Point (ZeroFit)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 57.6
+      },
+      {
+        "config": "4-Tourn + 2-Pt + Point (Repair)",
+        "solved": 20,
+        "total": 20,
+        "solve_rate_pct": 100.0,
+        "mean_cost": 52.1
+      }
+    ],
+    "convergence_curves": {
+      "4-Tourn + 2-Pt + Point (Resample)": [
+        {
+          "generation": 0,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 1,
+          "mean_best_fitness": 9941.45,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 2,
+          "mean_best_fitness": 9941.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 3,
+          "mean_best_fitness": 9942.1,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 4,
+          "mean_best_fitness": 9942.2,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 5,
+          "mean_best_fitness": 9942.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 6,
+          "mean_best_fitness": 9942.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 7,
+          "mean_best_fitness": 9942.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 8,
+          "mean_best_fitness": 9942.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 9,
+          "mean_best_fitness": 9942.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 10,
+          "mean_best_fitness": 9942.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 11,
+          "mean_best_fitness": 9942.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 12,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 13,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 14,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 15,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 16,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 17,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 18,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 19,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 20,
+          "mean_best_fitness": 9942.9,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 21,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 22,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 23,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 24,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 25,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 26,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 27,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 28,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 29,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 30,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 31,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 32,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 33,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 34,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 35,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 36,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 37,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 38,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 39,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 40,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 41,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 42,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 43,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 44,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 45,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 46,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 47,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 48,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 49,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 50,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 51,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 52,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 53,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 54,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 55,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 56,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 57,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 58,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 59,
+          "mean_best_fitness": 9943.3,
+          "mean_min_conflict": 0
+        }
+      ],
+      "4-Tourn + 1-Pt + Point (Resample)": [
+        {
+          "generation": 0,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 1,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 2,
+          "mean_best_fitness": 9941.1,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 3,
+          "mean_best_fitness": 9941.2,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 4,
+          "mean_best_fitness": 9941.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 5,
+          "mean_best_fitness": 9942.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 6,
+          "mean_best_fitness": 9942.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 7,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 8,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 9,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 10,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 11,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 12,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 13,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 14,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 15,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 16,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 17,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 18,
+          "mean_best_fitness": 9943.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 19,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 20,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 21,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 22,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 23,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 24,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 25,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 26,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 27,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 28,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 29,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 30,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 31,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 32,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 33,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 34,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 35,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 36,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 37,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 38,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 39,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 40,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 41,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 42,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 43,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 44,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 45,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 46,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 47,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 48,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 49,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 50,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 51,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 52,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 53,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 54,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 55,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 56,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 57,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 58,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 59,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        }
+      ],
+      "Roulette + 2-Pt + Point (Resample)": [
+        {
+          "generation": 0,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 1,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 2,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 3,
+          "mean_best_fitness": 9941.4,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 4,
+          "mean_best_fitness": 9941.45,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 5,
+          "mean_best_fitness": 9941.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 6,
+          "mean_best_fitness": 9941.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 7,
+          "mean_best_fitness": 9941.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 8,
+          "mean_best_fitness": 9942.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 9,
+          "mean_best_fitness": 9942.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 10,
+          "mean_best_fitness": 9943.15,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 11,
+          "mean_best_fitness": 9943.15,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 12,
+          "mean_best_fitness": 9943.15,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 13,
+          "mean_best_fitness": 9943.15,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 14,
+          "mean_best_fitness": 9943.15,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 15,
+          "mean_best_fitness": 9943.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 16,
+          "mean_best_fitness": 9943.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 17,
+          "mean_best_fitness": 9943.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 18,
+          "mean_best_fitness": 9943.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 19,
+          "mean_best_fitness": 9943.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 20,
+          "mean_best_fitness": 9943.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 21,
+          "mean_best_fitness": 9943.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 22,
+          "mean_best_fitness": 9943.9,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 23,
+          "mean_best_fitness": 9943.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 24,
+          "mean_best_fitness": 9944.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 25,
+          "mean_best_fitness": 9944.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 26,
+          "mean_best_fitness": 9944.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 27,
+          "mean_best_fitness": 9944.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 28,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 29,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 30,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 31,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 32,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 33,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 34,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 35,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 36,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 37,
+          "mean_best_fitness": 9944.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 38,
+          "mean_best_fitness": 9944.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 39,
+          "mean_best_fitness": 9944.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 40,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 41,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 42,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 43,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 44,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 45,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 46,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 47,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 48,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 49,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 50,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 51,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 52,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 53,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 54,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 55,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 56,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 57,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 58,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 59,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        }
+      ],
+      "4-Tourn + 2-Pt + Swap (Resample)": [
+        {
+          "generation": 0,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 1,
+          "mean_best_fitness": 9941.15,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 2,
+          "mean_best_fitness": 9941.45,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 3,
+          "mean_best_fitness": 9942.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 4,
+          "mean_best_fitness": 9943.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 5,
+          "mean_best_fitness": 9944.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 6,
+          "mean_best_fitness": 9944.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 7,
+          "mean_best_fitness": 9944.45,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 8,
+          "mean_best_fitness": 9944.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 9,
+          "mean_best_fitness": 9944.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 10,
+          "mean_best_fitness": 9944.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 11,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 12,
+          "mean_best_fitness": 9945.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 13,
+          "mean_best_fitness": 9945.5,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 14,
+          "mean_best_fitness": 9945.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 15,
+          "mean_best_fitness": 9945.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 16,
+          "mean_best_fitness": 9945.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 17,
+          "mean_best_fitness": 9945.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 18,
+          "mean_best_fitness": 9945.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 19,
+          "mean_best_fitness": 9945.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 20,
+          "mean_best_fitness": 9946.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 21,
+          "mean_best_fitness": 9946.1,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 22,
+          "mean_best_fitness": 9946.1,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 23,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 24,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 25,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 26,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 27,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 28,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 29,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 30,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 31,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 32,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 33,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 34,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 35,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 36,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 37,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 38,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 39,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 40,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 41,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 42,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 43,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 44,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 45,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 46,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 47,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 48,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 49,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 50,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 51,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 52,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 53,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 54,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 55,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 56,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 57,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 58,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 59,
+          "mean_best_fitness": 9946.25,
+          "mean_min_conflict": 0
+        }
+      ],
+      "4-Tourn + 2-Pt + Reverse (Resample)": [
+        {
+          "generation": 0,
+          "mean_best_fitness": 9940.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 1,
+          "mean_best_fitness": 9941.4,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 2,
+          "mean_best_fitness": 9941.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 3,
+          "mean_best_fitness": 9941.8,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 4,
+          "mean_best_fitness": 9942.7,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 5,
+          "mean_best_fitness": 9942.9,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 6,
+          "mean_best_fitness": 9943.65,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 7,
+          "mean_best_fitness": 9944.25,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 8,
+          "mean_best_fitness": 9944.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 9,
+          "mean_best_fitness": 9944.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 10,
+          "mean_best_fitness": 9944.35,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 11,
+          "mean_best_fitness": 9944.55,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 12,
+          "mean_best_fitness": 9944.6,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 13,
+          "mean_best_fitness": 9944.8,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 14,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 15,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 16,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 17,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 18,
+          "mean_best_fitness": 9944.85,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 19,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 20,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 21,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 22,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 23,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 24,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 25,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 26,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 27,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 28,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 29,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 30,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 31,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 32,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 33,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 34,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 35,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 36,
+          "mean_best_fitness": 9944.95,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 37,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 38,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 39,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 40,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 41,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 42,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 43,
+          "mean_best_fitness": 9945.0,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 44,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 45,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 46,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 47,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 48,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 49,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 50,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 51,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 52,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 53,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 54,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 55,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 56,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 57,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 58,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        },
+        {
+          "generation": 59,
+          "mean_best_fitness": 9945.05,
+          "mean_min_conflict": 0
+        }
+      ]
+    }
+  }
+}
